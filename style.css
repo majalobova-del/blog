@@ -1,0 +1,64 @@
+.header {
+    background:#2e7cdb;
+background: linear-gradient(90deg, rgba(46, 124, 219, 1) 0%, rgba(83, 186, 237, 1) 50%, rgba(83, 150, 237, 1) 100%);
+-webkit-box-shadow: -2px 2px 15px 12px rgba(0,0,0,0.52); 
+box-shadow: -2px 2px 15px 12px rgba(0,0,0,0.52);
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 50px;
+}
+.header-logo {
+    height: 100px;
+
+}
+body {
+    margin: 0;
+}
+.img {
+    display: inline-block;
+}
+
+.card {
+    background-color: beige;
+    width: 650px;
+    padding: 15px;
+    border-radius: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 25px;
+}
+
+.card-img {
+    width: 100px;
+    border-radius: 10px;
+}
+
+.footer {
+    background-color: rgb(34, 76, 181);
+    padding: 80px;
+    display: flex;
+    justify-content: center;
+
+}
+
+.social {
+    width: 80px;
+    height: 80px;
+    background-color: cornsilk;
+    border-radius: 50%;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 1s;
+
+
+}
+.social:hover {
+    background-color: rgb(40, 69, 255);
+    border-radius: 5px;
+}
+
+body {
+    font-family: "Roboto"
+}
